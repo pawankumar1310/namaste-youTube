@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { useDispatch } from "react-redux";
 import { closeMenu } from "../utils/appSlice";
 import { useSearchParams } from "react-router-dom";
+import CommentsContainer from "./CommentsContainer";
 
 const WatchPage = () => {
     const[searchParams, setSearchParams] = useSearchParams();
@@ -15,12 +16,14 @@ const WatchPage = () => {
         <>
             <div>
                 <iframe
-                    width="1050"
-                    height="450"
+                    width="1020"
+                    height="420"
                     src={"https://www.youtube.com/embed/" + searchParams.get("v")}
                     allowFullScreen>
                 </iframe>
+                 <CommentsContainer/>
             </div>
+           
         </>
     )
 }
