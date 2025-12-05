@@ -31,3 +31,26 @@
 - comments feature
 - reddit nested comments search in google (to see feature)
 
+## Bonus-3 Wrapping up YouTube project
+- Live chat 
+- Infinite scroll
+- Pagination
+
+- Challenges in live chat :
+    - Get data live (Data layer)
+        - There are two ways to handle live data 
+            1. WebSockets :
+                - It is a two way communication.
+                - It's a handsake between server and UI.
+                - No regular interval.
+                - Example : trading platform (Zerodha), Whatsapp
+
+            2. API (Long) Polling :
+                - It is one way communication from server to UI.
+                - It's regular interval.
+                - Example : Gmail, Cricbuzz, Youtube
+
+    - update the UI (UI layer)
+
+    
+

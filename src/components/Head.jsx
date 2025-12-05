@@ -108,7 +108,7 @@ const Head = () => {
                             src="./src/assets/search.png"
                         />
                     </div>
-                    {showSuggestion && <div className="absolute bg-white py-2 px-5 w-[41rem] shadow-lg rounded-lg mt-8 border border-gray-300">
+                    {showSuggestion && <div className="absolute bg-white py-2 px-5 w-164 shadow-lg rounded-lg mt-8 border border-gray-300">
                         <ul>
                             {suggestions.map((item, index) => <li key={index} className="hover:bg-gray-200">🔍 {item}</li>)}
                             
