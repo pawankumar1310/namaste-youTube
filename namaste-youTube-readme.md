@@ -52,5 +52,49 @@
 
     - update the UI (UI layer)
 
-    
+## Bonus - 4. useMemo, useCallback, useRef Hooks
+- React official website : https://react.dev/
+- Hooks
+    - useMemo :
+        - It will increase the performance of the app.
+        - useMemo is a React Hook that lets you cache the result of a calculation between re-renders.
+        - const cachedValue = useMemo(calculateValue, dependencies)
 
+        - nth prime number
+    
+    - useCallback :
+        - useCallback is a React Hook that lets you cache a function definition between re-renders.
+        - const cachedFn = useCallback(fn, dependencies)
+
+    - useRef : 
+        - useRef is a React Hook that lets you reference a value that’s not needed for rendering.
+        - const ref = useRef(initialValue)
+
+- Create Demo component.
+- Difference between normal javascript varialbe, state variable and ref variable.
+    - let               => let x = 0;
+    - state (hooks)     => const [x, setX] = useState(0);
+    - ref               => const ref = useRef(0);
+
+✅ Normal variable (let)
+    - let x = 0;
+    - Re-renders do NOT remember this value.
+    - When a React component re-renders, normal variables get reset.
+    - Changing this variable does NOT trigger a re-render.
+    - Useful only for calculations inside the same render cycle.
+
+✅ State variable (useState)
+    - const [x, setX] = useState(0);
+    - Value is preserved across re-renders.
+    - Updating state using setX() triggers a re-render.
+    - Must be updated using setter function.
+    - Good for anything that affects the UI.
+
+✅ Ref variable (useRef)
+    - const ref = useRef(0);
+    - Value is preserved across re-renders.
+    - Updating ref.current does NOT trigger re-render.
+    - Useful for:
+        - storing values across renders without re-rendering
+        - DOM access (ref={myRef})
+        - hold old values, timers, IDs, sockets, etc.

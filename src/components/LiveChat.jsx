@@ -23,7 +23,9 @@ const LiveChat = () => {
 
     return (
         <>
+        <p className="absolute font-bold shadow px-5 ml-1 py-2 bg-blue-200 w-80 border border-black rounded-lg">Live Chat</p>
             <div className="ml-1 p-2 border border-black w-full h-[420px] bg-gray-100 rounded-lg overflow-y-scroll flex flex-col-reverse">
+                
                 {chatMessages.map((chat, index) =>
                     <ChatMessage
                         key={index}
@@ -47,7 +49,7 @@ const LiveChat = () => {
                     onChange={(e) => setLiveMessage(e.target.value)}
                     className="border border-black m-2 rounded-lg px-3"
                     type="text" />
-                <button className="px-5 ml-2 cursor-pointer bg-blue-300 rounded-lg font-bold">Send</button>
+                <button className="px-6 ml-2 cursor-pointer bg-blue-300 rounded-lg font-bold">Send</button>
             </form>
         </>
     )

@@ -15,6 +15,11 @@ const Sidebar = () => {
                             Home
                         </Link>
                     </li>
+                    <li className="font-bold hover:bg-gray-300 rounded-lg pl-5 py-1 cursor-pointer">
+                        <Link to={"/demo"}>
+                            Demo
+                        </Link>
+                    </li>
                     <li className="pl-5">Shorts</li>
                     <li className="pl-5">Videos</li>
                     <li className="pl-5">Live</li>

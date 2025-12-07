@@ -6,6 +6,8 @@ import { createBrowserRouter, RouterProvider } from "react-router-dom"
 import Body from './components/Body.jsx'
 import MainContainer from './components/MainContainer.jsx'
 import WatchPage from './components/WatchPage.jsx'
+import Demo from './components/Demo.jsx'
+import Demo2 from './components/Demo2.jsx'
 
 const appRounter = createBrowserRouter([
     {
@@ -19,6 +21,13 @@ const appRounter = createBrowserRouter([
             {
                 path: "/watch",
                 element: <WatchPage />
+            },
+            {
+                path:"/demo",
+                element:<div className='flex'>
+                <Demo/>
+                <Demo2/>
+                </div>
             }
         ]
     }
@@ -26,7 +35,6 @@ const appRounter = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
     <>
-        
         <RouterProvider router={appRounter} />
     </>
 )

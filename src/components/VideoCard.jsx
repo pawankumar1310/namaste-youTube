@@ -1,10 +1,14 @@
+import { useSelector } from "react-redux";
+
 const VideoCard = ({info})=>{
     const {snippet, statistics} = info;
     const {channelTitle, thumbnails, title} = snippet;
 
+    const isMenuOpen = useSelector(store => store.app.isMenuOpen);
+
     return(
         <>
-        <div className="p-2 m-2 shadow-lg w-56 cursor-pointer">
+        <div className={isMenuOpen ? "p-2 m-2 shadow-lg w-56 cursor-pointer" : "p-2 m-2 shadow-lg w-63 cursor-pointer"}>
             <img alt="thumbnail"
             src={thumbnails.medium.url}
             />
