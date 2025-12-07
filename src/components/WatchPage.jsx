@@ -15,12 +15,13 @@ const WatchPage = () => {
 
     return (
         <div className="flex flex-col w-full">
-            <div className="px-2 flex">
+            <div className="px-2 flex w-full">
                 <div className="w-full">
                     <iframe
                         width="1000"
                         height="420"
-                        src={"https://www.youtube.com/embed/" + searchParams.get("v")}
+                        allow='autoplay'
+                        src={"https://www.youtube.com/embed/" + searchParams.get("v") +"?autoplay=1"}
                         allowFullScreen>
                     </iframe>
                 </div>
